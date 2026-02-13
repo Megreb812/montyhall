@@ -1,0 +1,13 @@
+Package: montyhall
+Title: Simulate Monty Hall Game
+Version: 0.0.0.9000
+Authors@R: 
+    person("Megan", "Kari", , "megreb812@gmail.com", role = c("aut", "cre"))
+Description: This package simulates the Monty Hall game multiple times to test probabilities. 
+Depends:
+    dplyr
+License: `use_mit_license()`, `use_gpl3_license()` or friends to pick a
+    license
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
